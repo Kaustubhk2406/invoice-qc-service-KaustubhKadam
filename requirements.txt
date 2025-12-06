@@ -1,0 +1,5 @@
+pdfplumber
+pydantic
+typer[all]
+fastapi
+uvicorn
